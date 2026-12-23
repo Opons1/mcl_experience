@@ -78,11 +78,11 @@ function mcl_experience.set_level(player, level)
 end
 
 function mcl_experience.get_xp(player)
-	return player:get_meta():get_int("xp")
+	return player:get_meta():get_int("mcl_xp")
 end
 
 function mcl_experience.set_xp(player, xp)
-	player:get_meta():set_int("xp", xp)
+	player:get_meta():set_int("mcl_xp", xp)
 
 	mcl_experience.update(player)
 end
